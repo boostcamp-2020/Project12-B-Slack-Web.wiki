@@ -1,0 +1,40 @@
+## 👨‍👦‍👦 Slack-Web B
+
+[개요](https://github.com/boostcamp-2020/IssueTracker-40/wiki/home) <br/>
+[그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-40/wiki/N계명) <br/>
+[개발 컨벤션](https://github.com/boostcamp-2020/IssueTracker-40/wiki/Convention) <br/>
+
+## 🔖 문서
+
+[API 설계](https://app.swaggerhub.com/apis-docs/issueTrack/issueTracker/1.0.0#/) <br />
+[DB 설계](https://github.com/boostcamp-2020/IssueTracker-40/wiki/DB-%EC%84%A4%EA%B3%84) <br />
+[브랜치 전략](https://github.com/boostcamp-2020/IssueTracker-40/wiki/Branch-%EC%A0%84%EB%9E%B5) <br/>
+
+
+
+## 📝 회의록
+
+<details>
+    <summary>Week 1</summary>
+    <ul>
+        <li><a href=''>회의록(201116)</a></li>
+    </ul>
+</details>
+
+
+<details>
+    <summary>Week 2</summary>
+</details>
+
+
+<details>
+    <summary>Week 3</summary>
+</details>
+
+
+
+
+## 💬 기술 공유
+[조대협님의 쿠버네티스](https://bcho.tistory.com/1255) <br/>
+[쿠버네티스 시작하기](https://subicura.com/2019/05/19/kubernetes-basic-1.html) <br/>
+[쿠버네티스 미니큐브](https://kubernetes.io/docs/tutorials/hello-minikube/#objectives)
