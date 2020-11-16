@@ -17,7 +17,7 @@
 <details>
     <summary>Week 1</summary>
     <ul>
-        <li><a href=''>회의록(201116)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201116)'>회의록(201116)</a></li>
     </ul>
 </details>
 
