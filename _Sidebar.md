@@ -6,9 +6,9 @@
 
 ## 🔖 문서
 
-[API 설계](https://app.swaggerhub.com/apis-docs/issueTrack/issueTracker/1.0.0#/) <br />
-[DB 설계](https://github.com/boostcamp-2020/IssueTracker-40/wiki/DB-%EC%84%A4%EA%B3%84) <br />
-[브랜치 전략](https://github.com/boostcamp-2020/IssueTracker-40/wiki/Branch-%EC%A0%84%EB%9E%B5) <br/>
+[API 설계]() <br />
+[DB 설계]() <br />
+[브랜치 전략](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5) <br/>
 
 
 
