@@ -1,6 +1,4 @@
-# 데이터 베이스 설계
-
-### 요구사항 분석
+## 요구사항 분석
 
 ### System
 
@@ -48,7 +46,7 @@
 
 - file은 URI 정보를 가진다.
 
-### 후보 개체 선정
+## 후보 개체 선정
 
 - User
 - ChatRoom
@@ -58,7 +56,7 @@
 - Reaction
 - File
 
-### 후보 관계 선정
+## 후보 관계 선정
 
 |       관계       | 타입 |      속성      |
 | :--------------: | :--: | :------------: |
@@ -71,13 +69,13 @@
 |  reply-reaction  | 1:n  |                |
 |    reply-file    | 1:n  |                |
 
-### 검토
+## 검토
 
 - 1:1 관계를 가지고 있는 message-thread 관계에서 thread에 대해 많은 속성을 가지지 않기에 릴레이션을 생성하지 않고 추후 message와 reply의 1:n 관계를 생성해 속성명을 thread로 관리하는 것이 좋다고 판단
 
 
 
-### 최종 개체 선정
+## 최종 개체 선정
 
 - User
 - ChatRoom
@@ -86,7 +84,7 @@
 - Reaction
 - File
 
-### 최종 관계 선정
+## 최종 관계 선정
 
 |       관계       | 타입 |      속성      |
 | :--------------: | :--: | :------------: |
@@ -98,5 +96,5 @@
 |  reply-reaction  | 1:n  |                |
 |    reply-file    | 1:n  |                |
 
-### ERD
+## ERD
 ![ERD](https://user-images.githubusercontent.com/33643752/99625518-c898e100-2a73-11eb-9e77-182bfdbbc921.png)
