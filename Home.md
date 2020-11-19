@@ -9,7 +9,6 @@
     - Styled-component
     - Redux
     - 함수형
-    - Electron
     - axios
 
 - BE
