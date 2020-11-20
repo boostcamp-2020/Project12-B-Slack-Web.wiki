@@ -29,6 +29,7 @@
 
 - 서버
     - MYSQL
+    - Redis
     - Docker
 
 - CI / CD
