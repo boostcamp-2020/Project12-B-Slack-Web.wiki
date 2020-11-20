@@ -22,6 +22,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201118)'>회의록(201118)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201119)'>회의록(201119)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201120)'>회의록(201120)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D(201120)'>1주차 회고록(201120)</a></li>
     </ul>
 </details>
 
