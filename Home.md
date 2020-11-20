@@ -28,7 +28,6 @@
     - Jest
 
 - 서버
-    - SQLite / better-SQLite (개발할때만)
     - MYSQL
     - Docker
 
