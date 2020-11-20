@@ -6,7 +6,7 @@
 ### 💻 기술 스택
 - 공통
     - Typescript
-    - ESLint, TSLint, prettier
+    - ESLint, prettier
 - FE
     - React
     - StoryBook / Atomic Design
