@@ -83,11 +83,13 @@
 - Reply
 - Reaction
 - File
+- Section
 
 ## 최종 관계 선정
 
 |       관계       | 타입 |      속성      |
 | :--------------: | :--: | :------------: |
+|  user-Section    | 1:n  |               |
 |  user-chatRoom   | n:m  | 섹션, 알림여부 |
 | chatRoom-message | 1:n  |     핀여부     |
 |   message-file   | 1:n  |                |
@@ -97,4 +99,4 @@
 |    reply-file    | 1:n  |                |
 
 ## ERD
-![ERD](https://user-images.githubusercontent.com/33643752/99625518-c898e100-2a73-11eb-9e77-182bfdbbc921.png)
+![ERD](https://user-images.githubusercontent.com/33643752/99928392-40288200-2d8c-11eb-8b38-818dd9a6e998.png)
