@@ -32,5 +32,5 @@
     - Redis
     - Docker
 
-- CI / CD
+- container orchestration
     - Kubernetes
