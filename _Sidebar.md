@@ -30,6 +30,9 @@
 
 <details>
     <summary>Week 2</summary>
+    <ul>
+        <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%A9%98%ED%86%A0%EB%A7%81(201123)'>멘토링(201123)</a></li>
+    </ul>
 </details>
 
 
