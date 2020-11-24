@@ -10,7 +10,7 @@
 [API 설계](https://app.swaggerhub.com/apis-docs/Do-ho/black/1.0.0) <br />
 [DB 설계](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/DB-%EC%84%A4%EA%B3%84) <br />
 [브랜치 전략](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5) <br/>
-[Server 환경 설정](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/server-env-%EC%84%A4%EC%A0%95-%EB%B0%8F-docker-compose-%ED%99%9C%EC%9A%A9-%EB%B0%A9%EB%B2%95)
+[Server 환경 설정](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/Server-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95) <br/>
 
 
 ## 📝 회의록
