@@ -24,7 +24,7 @@
 
 ## docker-compose 활용 방법
 
-- server 개발을 하는데 있어서 docker-compose를 이용해 개발 환경을 구성하기로 했습니다.
+- server 개발을 하는 데 있어서 docker-compose를 이용해 개발 환경을 구성하기로 했습니다.
 
 - docker-compose를 이용해 MySQL 컨테이너와 Redis 컨테이너를 실행합니다.
 
