@@ -54,7 +54,6 @@
         <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201204)'>회의록(201204)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%981(201204)'>피어세션1(201204)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%982(201204)'>피어세션2(201204)</a></li>
-        <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%983(201204)'>피어세션2(201204)</a></li>
 
     </ul>
 </details>
