@@ -63,6 +63,7 @@
     <ul>
         <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201207)'>회의록(201207)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201208)'>회의록(201208)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201209)'>회의록(201209)</a></li>
     </ul>
 </details>
 
