@@ -11,7 +11,7 @@
 [DB 설계](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/DB-%EC%84%A4%EA%B3%84) <br />
 [브랜치 전략](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5) <br/>
 [Server 환경 설정](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/Server-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95) <br/>
-
+[socket.io 명세서](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/socket.io-%EB%AA%85%EC%84%B8%EC%84%9C) <br/>
 
 ## 📝 회의록
 
