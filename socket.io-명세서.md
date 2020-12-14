@@ -13,6 +13,7 @@ socket.emit('create message',{
 ```
 비고: 생성될 메시지 정보를 서버에 전달
 
+
 > event name: ```update message```
 ```
 socket.emit('create message',{
