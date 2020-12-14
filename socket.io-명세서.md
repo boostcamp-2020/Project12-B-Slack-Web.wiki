@@ -12,8 +12,7 @@ socket.emit('create message',{
     })
 ```
 비고: 생성될 메시지 정보를 서버에 전달
-
-
+<br><br><br>
 > event name: ```update message```
 ```
 socket.emit('create message',{
@@ -22,6 +21,7 @@ socket.emit('create message',{
     })
 ```
 비고: 수정될 메시지 정보를 서버에 전달
+<br><br><br>
 
 > event name: ```delete message```
 ```
@@ -30,6 +30,7 @@ socket.emit('delete message',{
     })
 ```
 비고: 삭제될 메시지의 정보를 서버에 전달
+<br><br><br>
 
 ### on
 > event name: ```create message``` 
@@ -56,6 +57,7 @@ message
 }
 ```
 비고: 서버로부터 생성된 메시지의 정보를 받음
+<br><br><br>
 
 > event name: ```update message```
 ```
@@ -71,6 +73,7 @@ message
     }
 ```
 비고: 서버로부터 수정된 메시지의 정보를 받음
+<br><br><br>
 
 > event name: ```delete message```
 ```
@@ -85,6 +88,7 @@ message
 }
 ```
 비고: 서버로부터 삭제된 메시지의 정보를 받음
+<br><br><br>
 
 
 ## reply
@@ -100,6 +104,7 @@ socket.emit('create reply',{
     })
 ```
 비고: 생성될 reply 정보를 서버에 전달
+<br><br><br>
 
 > event name: ```update reply```
 ```
@@ -109,6 +114,7 @@ socket.emit('create reply',{
     })
 ```
 비고: 수정될 메시지 정보를 서버에 전달
+<br><br><br>
 
 > event name: ```delete reply```
 ```
@@ -117,6 +123,7 @@ socket.emit('delete reply',{
     })
 ```
 비고: 삭제될 reply의 정보를 서버에 전달
+<br><br><br>
 
 ### on
 > event name: ```create reply``` 
@@ -141,6 +148,7 @@ reply
 }
 ```
 비고: 서버로부터 생성된 reply의 정보를 받음
+<br><br><br>
 
 > event name: ```update reply```
 ```
@@ -156,6 +164,7 @@ reply
     }
 ```
 비고: 서버로부터 수정된 reply의 정보를 받음
+<br><br><br>
 
 > event name: ```delete reply```
 ```
@@ -183,6 +192,7 @@ socket.emit('join chatroom',{
     })
 ```
 비고: 사용자를 해당 채팅방의 room에 join (채팅방 생성, 채팅방 참여 등에서 최초 1회만 사용)
+<br><br><br>
 
 ## reaction
 
@@ -198,6 +208,7 @@ socket.emit('create reaction',{
     })
 ```
 비고: 생성될 messageReaction의 정보를 서버에 전달
+<br><br><br>
 
 > event name: ```delete reaction```
 ```
@@ -207,6 +218,7 @@ socket.emit('delete reaction',{
     })
 ```
 비고: 삭제될 messageReaction의 정보를 서버에 전달
+<br><br><br>
 
 ### on
 > event name: ```create reaction``` 
@@ -232,6 +244,7 @@ messageReaction
 }
 ```
 비고: 서버로부터 생성된 reaction의 정보를 받음
+<br><br><br>
 
 > event name: ```delete reaction``` 
 ```
@@ -256,3 +269,4 @@ messageReaction
 }
 ```
 비고: 서버로부터 삭제된 reaction의 정보를 받음
+<br><br><br>
