@@ -76,6 +76,7 @@
 <details>
     <summary>Week 5</summary>
     <ul>
+        <li><a href='https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201214)'>회의록(201214)</a></li>
     </ul>
 </details>
 
