@@ -196,24 +196,62 @@ socket.emit('create reaction',{
     emoji: string
     })
 ```
-비고: 생성될 reaction 정보를 서버에 전달
+비고: 생성될 messageReaction의 정보를 서버에 전달
+
+> event name: ```delete reaction```
+```
+socket.emit('delete reaction',{
+    messageId: number, 
+    reactionId: number
+    })
+```
+비고: 삭제될 messageReaction의 정보를 서버에 전달
 
 ### on
 > event name: ```create reaction``` 
 ```
-socket.on('create reaction', (reaction) =>{
+socket.on('create reaction', (messageReaction) =>{
         /*deploy code*/
     })
 ```
-reply
+messageReaction
 ```
 {
   reactionId: number,
   title: string,
   emoji: string,
   messageId: number,
-  displayNames: [ string ],
+  authors: [
+      { 
+          displayName: string, 
+          userId: number 
+      }
+  ],
   chatroomId: number
 }
 ```
 비고: 서버로부터 생성된 reaction의 정보를 받음
+
+> event name: ```delete reaction``` 
+```
+socket.on('delete reaction', (messageReaction) =>{
+        /*deploy code*/
+    })
+```
+messageReaction
+```
+{
+  reactionId: number,
+  title: string,
+  emoji: string,
+  messageId: number,
+  authors: [
+      { 
+          displayName: string, 
+          userId: number 
+      }
+  ],
+  chatroomId: number
+}
+```
+비고: 서버로부터 삭제된 reaction의 정보를 받음
