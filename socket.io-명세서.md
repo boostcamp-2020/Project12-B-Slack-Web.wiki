@@ -162,7 +162,7 @@ socket.on('delete reply', (reply) =>{
         /*deploy code*/
     })
 ```
-message
+reply
 ```
 {
     replyId: number
@@ -170,7 +170,7 @@ message
 ```
 비고: 서버로부터 삭제된 reply의 정보를 받음
 
-## reply
+## chatroom
 
 
 ### emit
@@ -183,3 +183,37 @@ socket.emit('join chatroom',{
 ```
 비고: 사용자를 해당 채팅방의 room에 join (채팅방 생성, 채팅방 참여 등에서 최초 1회만 사용)
 
+## reaction
+
+
+### emit
+
+> event name: ```create reaction``` 
+```
+socket.emit('create reaction',{
+    messageId: number, 
+    title:stirng, 
+    emoji: string
+    })
+```
+비고: 생성될 reaction 정보를 서버에 전달
+
+### on
+> event name: ```create reaction``` 
+```
+socket.on('create reaction', (reaction) =>{
+        /*deploy code*/
+    })
+```
+reply
+```
+{
+  reactionId: number,
+  title: string,
+  emoji: string,
+  messageId: number,
+  displayNames: [ string ],
+  chatroomId: number
+}
+```
+비고: 서버로부터 생성된 reaction의 정보를 받음
