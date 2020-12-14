@@ -198,6 +198,32 @@ socket.emit('join chatroom',{
 비고: 사용자를 해당 채팅방의 room에 join (채팅방 생성, 채팅방 참여 등에서 최초 1회만 사용)
 <br><br><br>
 
+
+> event name: ```join DM``` 
+```
+socket.emit('join DM',{
+    userId: number
+    chatroomId: number
+    })
+```
+비고: DM이 생성당한 사용자가 해당 DM에 조인할 수 있도록 chatroomId와 userId를 전달
+<br><br><br>
+### on
+
+> event name: ```join DM``` 
+```
+socket.on('join DM', (data) =>{
+        /*deploy code*/
+    })
+```
+reply
+```
+{
+    chatroomId: number
+}
+```
+비고: 서버로부터 해당 사용자가 참여할 DM의 chatroomId를 받음
+<br><br><br>
 </details>
 
 <details>
