@@ -1,6 +1,6 @@
 # Client
-
-## message
+<details>
+<summary>message</summary>
 
 ### emit
 
@@ -89,9 +89,11 @@ message
 ```
 비고: 서버로부터 삭제된 메시지의 정보를 받음
 <br><br><br>
+</details>
 
 
-## reply
+<details>
+<summary>reply</summary>
 
 
 ### emit
@@ -179,8 +181,10 @@ reply
 }
 ```
 비고: 서버로부터 삭제된 reply의 정보를 받음
+</details>
 
-## chatroom
+<details>
+<summary>chatroom</summary>
 
 
 ### emit
@@ -194,7 +198,10 @@ socket.emit('join chatroom',{
 비고: 사용자를 해당 채팅방의 room에 join (채팅방 생성, 채팅방 참여 등에서 최초 1회만 사용)
 <br><br><br>
 
-## reaction
+</details>
+
+<details>
+<summary>reaction</summary>
 
 
 ### emit
@@ -270,3 +277,5 @@ messageReaction
 ```
 비고: 서버로부터 삭제된 reaction의 정보를 받음
 <br><br><br>
+
+</details>
