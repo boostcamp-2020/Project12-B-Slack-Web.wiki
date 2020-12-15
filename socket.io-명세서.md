@@ -214,8 +214,8 @@ socket.emit('join DM',{
 ```
 socket.on('join DM', (data) =>{
         socket.emit('join chatroom',{
-    chatroomId: data.chatroomId
-       })
+            chatroomId: data.chatroomId
+        })
     })
 ```
 reply
