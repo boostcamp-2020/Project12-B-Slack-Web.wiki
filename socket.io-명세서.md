@@ -213,7 +213,9 @@ socket.emit('join DM',{
 > event name: ```join DM``` 
 ```
 socket.on('join DM', (data) =>{
-        /*deploy code*/
+        socket.emit('join chatroom',{
+    chatroomId: data.chatroomId
+       })
     })
 ```
 reply
