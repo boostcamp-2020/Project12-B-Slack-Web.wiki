@@ -248,8 +248,8 @@ socket.on('leave channel', (chatroom) =>{
 chatroom
 ```
 {
-  title: number,
-  description: number,
+  title: string,
+  description: string,
   isPrivate: bool,
   chatType: 'Channel',
   topic: string,
@@ -261,6 +261,7 @@ chatroom
       displayName: string
     }
   ],
+  chatroomId: number,
   leaveUserId: number
 }
 ```
