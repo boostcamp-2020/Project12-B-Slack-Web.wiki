@@ -208,6 +208,17 @@ socket.emit('join DM',{
 ```
 비고: DM이 생성당한 사용자가 해당 DM에 조인할 수 있도록 chatroomId와 userId를 전달
 <br><br><br>
+
+> event name: ```leave channel``` 
+```
+socket.emit('leave channel',{
+    chatroomId: number
+    })
+```
+비고: 해당 사용자가 해당 chatroom에서 떠나도록 DB에서 설정, 해당 챗룸 구독 해제 
+<br><br><br>
+
+
 ### on
 
 > event name: ```join DM``` 
@@ -218,7 +229,7 @@ socket.on('join DM', (data) =>{
         })
     })
 ```
-reply
+data
 ```
 {
     chatroomId: number
@@ -226,6 +237,36 @@ reply
 ```
 비고: 서버로부터 해당 사용자가 참여할 DM의 chatroomId를 받음
 <br><br><br>
+
+
+> event name: ```leave channel``` 
+```
+socket.on('leave channel', (chatroom) =>{
+        /*deploy code*/
+    })
+```
+chatroom
+```
+{
+  title: number,
+  description: number,
+  isPrivate: bool,
+  chatType: 'Channel',
+  topic: string,
+  userCount: nmumber,
+  users: [
+    User {
+      userId: number,
+      profileUri: string,
+      displayName: string
+    }
+  ],
+  leaveUserId: number
+}
+```
+비고: 사용자가 해당 채팅방을 떠났을 경우 서버로부터 새롭게 갱신된 채팅방의 정보와 떠난 userId를 받음
+<br><br><br>
+
 </details>
 
 <details>
