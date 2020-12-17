@@ -28,3 +28,5 @@
     - MYSQL
     - Redis
     - Docker
+    - Docker-compose
+    - nginx
