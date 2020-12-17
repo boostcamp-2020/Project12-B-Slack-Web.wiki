@@ -5,31 +5,4 @@
 
 ### 💻 기술 스택
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F3f882aec-f42e-4e8e-a2f1-e51ceeda18dd%2F_.jpg?table=block&id=d480931f-699d-4104-a439-8316a7732ae6&width=2190&userId=1c0949a2-184e-4a30-a583-acac55621d81&cache=v2)
-
-- 공통
-    - Typescript
-    - ESLint, prettier
-- FE
-    - React
-    - StoryBook
-    - Atomic Design
-    - Webpack
-    - Styled-component
-    - Redux
-    - axios
-
-- BE
-    - Express
-    - OAuth2
-    - JWT
-    - Socket.io
-    - Swagger
-    - typeORM
-
-- 서버
-    - MYSQL
-    - Redis
-    - Docker
-    - Docker-compose
-    - nginx
+![stack](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/3f882aec-f42e-4e8e-a2f1-e51ceeda18dd/_.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201217%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201217T013252Z&X-Amz-Expires=86400&X-Amz-Signature=5d57c3e52812263c13c90a0b15fa28f0daa2a8827c23eb0a06c279743e5e4fe2&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_.jpg%22)
