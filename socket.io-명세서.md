@@ -428,7 +428,7 @@ replyReaction
   chatroomId: number
 }
 ```
-비고: 서버로부터 삭제된 reaction의 정보를 받음
+비고: 서버로부터 삭제된 reply reaction의 정보를 받음
 
 <br><br><br>
 
