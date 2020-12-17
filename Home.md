@@ -9,11 +9,11 @@
     - ESLint, prettier
 - FE
     - React
-    - StoryBook / Atomic Design
+    - StoryBook
+    - Atomic Design
     - Webpack
     - Styled-component
     - Redux
-    - 함수형
     - axios
 
 - BE
@@ -21,16 +21,10 @@
     - OAuth2
     - JWT
     - Socket.io
-    - Web Notification
     - Swagger
-    - Multer
     - typeORM
-    - Jest
 
 - 서버
     - MYSQL
     - Redis
     - Docker
-
-- container orchestration
-    - Kubernetes
