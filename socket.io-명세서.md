@@ -349,3 +349,87 @@ messageReaction
 <br><br><br>
 
 </details>
+
+<details>
+<summary>reply reaction</summary>
+
+### emit
+
+> event name: ```create reply reaction``` 
+```
+socket.emit('create reply reaction',{
+    chatroomId: number,
+    replyId: number, 
+    title: stirng, 
+    emoji: string
+    })
+```
+비고: 생성될 replyReaction의 정보를 서버에 전달
+<br><br><br>
+
+> event name: ```delete reply reaction```
+```
+socket.emit('delete reply reaction',{
+    replyId: number, 
+    reactionId: number,
+    chatroomId: number
+    })
+```
+비고: 삭제될 replyReaction의 정보를 서버에 전달
+<br><br><br>
+
+### on
+> event name: ```create reply reaction``` 
+```
+socket.on('create reply reaction', (replyReaction) =>{
+        /*deploy code*/
+    })
+```
+replyReaction
+```
+{
+  reactionId: number,
+  title: string,
+  emoji: string,
+  replyId: number,
+  authors: [ 
+    { 
+      displayName: string, 
+      userId: number 
+    } 
+  ],
+  messageId: number,
+  chatroomId: number
+}
+```
+비고: 서버로부터 생성된 reply reaction의 정보를 받음
+<br><br><br>
+
+> event name: ```delete reply reaction``` 
+```
+socket.on('delete reply reaction', (replyReaction) =>{
+        /*deploy code*/
+    })
+```
+replyReaction
+```
+{
+  reactionId: number,
+  title: string,
+  emoji: string,
+  replyId: number,
+  authors: [ 
+    { 
+      displayName: string, 
+      userId: number 
+    } 
+  ],
+  messageId: number,
+  chatroomId: number
+}
+```
+비고: 서버로부터 삭제된 reaction의 정보를 받음
+
+<br><br><br>
+
+</details>
