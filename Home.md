@@ -5,4 +5,4 @@
 
 ### 💻 기술 스택
 
-![stack](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/3f882aec-f42e-4e8e-a2f1-e51ceeda18dd/_.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201217%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201217T013252Z&X-Amz-Expires=86400&X-Amz-Signature=5d57c3e52812263c13c90a0b15fa28f0daa2a8827c23eb0a06c279743e5e4fe2&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_.jpg%22)
+![stack](https://user-images.githubusercontent.com/59037261/102005071-5a38fd00-3d59-11eb-8988-74c3d8d00767.JPG)
