@@ -238,6 +238,29 @@ data
 비고: 서버로부터 해당 사용자가 참여할 DM의 chatroomId를 받음
 <br><br><br>
 
+> event name: ```join chatroom``` 
+```
+socket.on('join chatroom', (data) =>{
+        /*deploy code*/
+    })
+```
+data
+```
+{
+  chatroomId: number,
+  users: [
+    User {
+      userId: number,
+      profileUri: string,
+      displayName: string
+    }
+  ],
+  userCount: number
+}
+```
+비고: 서버로부터 새로운 사용자가 참여한 chatroom의 갱신된 정보를 받음
+<br><br><br>
+
 
 > event name: ```leave channel``` 
 ```
