@@ -17,6 +17,42 @@
   
   # REDIS
   REDIS_PORT=redis_port
+  REDIS_HOST=reids_host
+
+  # PASSPORT
+  CLIENT_ID=client_id
+  CLIENT_SECRET=client_secret
+  CALLBACK_URL=callback_url
+
+  # JWT
+  JWT_SECRET=jwt_secret
+
+  # SESSION
+  SESSION_SECRET=session_secret
+
+  # CLIENT
+  CLIENT_ADDRESS=client_address
+  ```
+
+  
+<br/>
+
+## ormconfig env 설정
+
+- server 디렉토리의 `ormconfig.env` 파일을 생성합니다.
+
+  ```
+  TYPEORM_SEEDING_FACTORIES=src/factories/**/*{.ts,.js}
+  TYPEORM_SEEDING_SEEDS=src/seeds/**/*{.ts,.js}
+  TYPEORM_ENTITIES=src/model/**/*.ts
+  TYPEORM_CONNECTION=typeorm_connection 
+  TYPEORM_HOST=typeorm_host 
+  TYPEORM_USERNAME=typeorm_username 
+  TYPEORM_PASSWORD=typeorm_pasword 
+  TYPEORM_DATABASE=typeorm_database 
+  TYPEORM_PORT=typeorm_port 
+  TYPEORM_SYNCHRONIZE=true
+  TYPEORM_LOGGING=false
   ```
 
   
