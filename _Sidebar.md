@@ -94,9 +94,3 @@
 [배포 자동화 (feat. blue/green 배포)](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-(feat.-blue-green-%EB%B0%B0%ED%8F%AC))<br/>
 
 
-
-
-## 💬 기술 공유
-[조대협님의 쿠버네티스](https://bcho.tistory.com/1255) <br/>
-[쿠버네티스 시작하기](https://subicura.com/2019/05/19/kubernetes-basic-1.html) <br/>
-[쿠버네티스 미니큐브](https://kubernetes.io/docs/tutorials/hello-minikube/#objectives)
