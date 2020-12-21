@@ -55,7 +55,7 @@ blue/green 배포 전략을 사용한 이유는 서버를 동작시키기 위해
 - docker-compose는 이러한 docker 컨테이너를 정의를 작성해서 한 번에 많은 컨테이너들을 작동시킬 수 있는 툴입니다. black 프로젝트는 규모가 작기에 blue, green 컨테이너를 띄울 때 하나의 컨테이너만을 띄우지만 확장성을 고려해서 여러개의 host를 띄우는 것을 생각했기에 docker-compose를 선택했습니다.
 - 그리고 각 포트가 다른 blue/green 컨테이너로 트래픽이 가도록 로드밸런싱을 할 수 있기 위해 nginx를 활용했습니다.
 
-![fff](https://user-images.githubusercontent.com/37091190/102737573-211d1000-438b-11eb-969c-c4e15a3c8d69.png)
+![fff](https://user-images.githubusercontent.com/37091190/102737637-53c70880-438b-11eb-9da1-53d81ba22284.png)
 
 위 그림과 같이 구 버전인 blue 컨테이너로는 트래픽이 가지 않고 새롭게 배포된 버전인 green 컨테이너만으로 트래픽이 갈 수 있도록 nginx가 로드밸런싱을 하고 있습니다.
 
