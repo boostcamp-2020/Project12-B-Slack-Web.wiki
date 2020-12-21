@@ -86,7 +86,7 @@
 </details>
 
 ## 😶 우리의 고민
-[메시지 페이징]() <br/>
+[메시지 페이징](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80-%ED%8E%98%EC%9D%B4%EC%A7%95) <br/>
 
 ## 💬 기술 공유
 [조대협님의 쿠버네티스](https://bcho.tistory.com/1255) <br/>
