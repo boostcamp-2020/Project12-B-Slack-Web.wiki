@@ -87,6 +87,13 @@
 
 ## 😶 우리의 고민
 [메시지 페이징](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80-%ED%8E%98%EC%9D%B4%EC%A7%95) <br/>
+[Atomic Design Storybook](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/Atomic-Design---Storybook) <br/>
+[typeORM](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/TypeORM)<br/>
+[Redux를 활용한 상태 관리](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/Redux%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)<br/>
+[socket.io](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/socket.io)<br/>
+
+
+
 
 ## 💬 기술 공유
 [조대협님의 쿠버네티스](https://bcho.tistory.com/1255) <br/>
