@@ -12,7 +12,6 @@
 [브랜치 전략](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5) <br/>
 [Server 환경 설정](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/Server-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95) <br/>
 [socket.io 명세서](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/socket.io-%EB%AA%85%EC%84%B8%EC%84%9C) <br/>
-[배포 자동화 (feat. blue/green 배포)](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-(feat.-blue-green-%EB%B0%B0%ED%8F%AC))
 
 ## 📝 회의록
 
@@ -92,6 +91,7 @@
 [typeORM](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/TypeORM)<br/>
 [Redux를 활용한 상태 관리](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/Redux%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)<br/>
 [socket.io](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/socket.io)<br/>
+[배포 자동화 (feat. blue/green 배포)](https://github.com/boostcamp-2020/Project12-B-Slack-Web/wiki/%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-(feat.-blue-green-%EB%B0%B0%ED%8F%AC))<br/>
 
 
 
