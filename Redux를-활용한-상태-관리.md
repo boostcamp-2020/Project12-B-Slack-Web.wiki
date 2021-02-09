@@ -1,17 +1,18 @@
 > **Redux를 사용하게 된 이유**
 
 ```
-  Atomic Design pattern을 도입하게 되면서 상태 관리를 어떻게 하면 좋을 지 많이 고민했습니다. 전체적인 상태관리나 렌더링 흐름을
-잡아주는 무엇인가가 필요했는데요. 실제 교육과정 중 Context API나 useReducer와 같은 Hook API를 배웠지만 많이 사용되는 Redux나
-React에 최적화되어있는 Recoil과 같은 상태 라이브러리에 대해서 도전해보고 싶었습니다. 여러 고민을 하다가 중앙집중적이게 Store를
-관리해서 개발할 수 있는 Redux를 도입하게 되었습니다.
+  Atomic Design pattern을 도입하게 되면서 상태 관리를 어떻게 하면 좋을 지 많이 고민했습니다. 전체적인 상태관리나
+렌더링 흐름을 잡아주는 무엇인가가 필요했는데요. 실제 교육과정 중 Context API나 useReducer와 같은 Hook API를 배웠지만
+많이 사용되는 Redux나 React에 최적화되어있는 Recoil과 같은 상태 라이브러리에 대해서 도전해보고 싶었습니다. 여러 고민을
+하다가 중앙집중적이게 Store를 관리해서 개발할 수 있는 Redux를 도입하게 되었습니다.
 ```
 
 > **첫 Redux의 도입**
 
 ```
-  Redux를 처음 도입을 하게 되면서 여러 사이트에서 어떤 구조가 좋을 지 확인을 하게 되었습니다. 그러던 중 react-redux를 도입하면서
-Container + Presenter Pattern 디자인 패턴을 이용해서 props를 통해 data와 action을 전달할 수 있다는 점을 알게 되었습니다.
+  Redux를 처음 도입을 하게 되면서 여러 사이트에서 어떤 구조가 좋을 지 확인을 하게 되었습니다. 그러던 중 react-redux를
+도입하면서 Container + Presenter Pattern 디자인 패턴을 이용해서 props를 통해 data와 action을 전달할 수 있다는 점을
+알게 되었습니다.
 ```
 
 ```tsx
@@ -30,8 +31,10 @@ const mapDispatchToProps = (dispatch: any) => {
 
 export default connect(null, mapDispatchToProps)(Channel);
 ```
-
-    react-redux의 connect함수를 이용해 Channel을 감싸는 고차 컴포넌트를 만들어냈고 dispatch를 통해 reducer 안에 있는 action을 쉽게 실행할 수 있었습니다.
+```
+  react-redux의 connect함수를 이용해 Channel을 감싸는 고차 컴포넌트를 만들어냈고 dispatch를 통해 reducer 안에 있는
+ action을 쉽게 실행할 수 있었습니다.
+```
 
 ```tsx
 /* Channel.tsx */
@@ -50,7 +53,10 @@ const Channel: React.FC<ChannelProps> = ({ children, chatroomClick, chatroomId, 
 };
 ```
 
-    컴포넌트는 props를 통해 전달받아 해당 함수나 데이터를 사용할 수 있게 되었고 쉽게 변동시켜 디자인적인 요소를 분리할 수 있었습니다.
+```
+  컴포넌트는 props를 통해 전달받아 해당 함수나 데이터를 사용할 수 있게 되었고 쉽게 변동시켜 디자인적인 요소를
+분리할 수 있었습니다.
+```
 
 ```tsx
 /* index.tsx */
@@ -58,7 +64,10 @@ import Channel from './Channel/ChannelContainer';
 export { Channel };
 ```
 
-    index에서는 Channel 컴포넌트 대신 ChannelContainer 컴포넌트를 두어 Channel 컴포넌트처럼 다른 파일에서 사용가능하도록 하였습니다.
+```
+  index에서는 Channel 컴포넌트 대신 ChannelContainer 컴포넌트를 두어 Channel 컴포넌트처럼 다른 파일에서
+사용가능하도록 하였습니다.
+```
 
 > **useSelector, useDispatch**
 
